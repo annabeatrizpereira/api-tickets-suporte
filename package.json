@@ -1,0 +1,12 @@
+{
+  "name": "ticket-suporte",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Anna Beatriz Pereira",
+  "license": "ISC",
+  "description": "API de gerenciamento de tickets de suporte"
+}
